@@ -7,5 +7,6 @@ services:
     environment:
       - smarthome.wakeup.endpoints=HEARTOFGOLD=08:BF:B8:01:33:17,IMAC=10:DD:B1:BD:FE:C2
       - smarthome.homelab.ilopwd=${ILOPWD}
+    # must be 'host' or broadcast from within the container won't work!!!!
     network_mode: host
     restart: on-failure
